@@ -1,0 +1,7 @@
+job_role,required_skills
+Data Analyst,"python, pandas, numpy, sql, excel, statistics, data visualization, power bi, tableau"
+Python Developer,"python, django, flask, fastapi, oop, git, sql, api, rest api"
+Machine Learning Engineer,"python, numpy, pandas, scikit-learn, machine learning, deep learning, tensorflow, pytorch, statistics"
+NLP Engineer,"python, nlp, nltk, spacy, transformers, bert, text classification, tf-idf, machine learning"
+Web Developer,"html, css, javascript, react, node.js, sql, git, api, responsive design"
+Data Scientist,"python, pandas, numpy, statistics, machine learning, sql, matplotlib, seaborn, scikit-learn"

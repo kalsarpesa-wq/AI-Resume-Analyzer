@@ -1,0 +1,12 @@
+YASH DUDHANE
+Computer Engineering Student
+
+SKILLS
+Python, Pandas, NumPy, SQL, Machine Learning, NLP, Scikit-learn, Git, HTML, CSS
+
+EDUCATION
+Bachelor of Engineering in Computer Engineering
+
+PROJECTS
+Student Feedback Sentiment Analyzer using NLP
+AI-based predictive maintenance project
