@@ -164,7 +164,7 @@ Higher similarity means a better job-role match.
 
 ## 👨‍💻 Author
 
-**Yash Dudhane**
+**Sneha Kalsarpe**
 
 Engineering Student
 
